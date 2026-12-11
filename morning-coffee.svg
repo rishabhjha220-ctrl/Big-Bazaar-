@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title">
+  <title id="title">Morning Ritual Coffee</title>
+  <rect width="800" height="800" rx="40" fill="#e8eee1"/>
+  <circle cx="600" cy="170" r="95" fill="#eac48b"/>
+  <path d="M92 631c91-105 177-102 251-33 86-96 205-93 365 27v112H92z" fill="#c6d6c1"/>
+  <ellipse cx="400" cy="658" rx="225" ry="38" fill="#b7c8b2"/>
+  <path d="m247 242 306-22 43 352-346 39z" fill="#a95e43"/>
+  <path d="m247 242 84-80 222 58-53 77z" fill="#c7845e"/>
+  <path d="m331 162-4 84 173 34 53-50z" fill="#8d4a38"/>
+  <path d="M250 290c87 28 202 20 326-18l29 263c-111 39-224 44-328 12z" fill="#b96c4d"/>
+  <path d="M300 358c64 24 135 26 205 6" fill="none" stroke="#e9c99b" stroke-width="8" stroke-linecap="round"/>
+  <text x="414" y="431" fill="#f7edce" font-family="Georgia,serif" font-size="54" text-anchor="middle">MORNING</text>
+  <text x="414" y="486" fill="#f7edce" font-family="Georgia,serif" font-size="54" text-anchor="middle">RITUAL</text>
+  <text x="414" y="530" fill="#ead9b9" font-family="Arial,sans-serif" font-size="17" letter-spacing="8" text-anchor="middle">SLOW ROAST · GOOD DAYS</text>
+  <path d="M157 375c-42-67-18-118 42-140-14 54 1 92 42 113M620 439c51-57 105-51 136-9-53 5-84 29-91 72" fill="#789476"/>
+  <path d="M190 329c8-30 20-54 42-73M642 476c24-22 52-36 85-40" fill="none" stroke="#607b61" stroke-width="8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title">
+  <title id="title">Everyday Ceramic Mug</title>
+  <rect width="800" height="800" rx="40" fill="#f4e9dc"/>
+  <circle cx="590" cy="180" r="90" fill="#f1ca98"/>
+  <path d="M99 655c107-98 218-104 322-18 91-81 173-84 280-13v88H99z" fill="#e4d3bd"/>
+  <ellipse cx="400" cy="637" rx="215" ry="37" fill="#d4c2aa"/>
+  <path d="M262 284h270v280c0 65-48 109-135 109s-135-44-135-109z" fill="#f7f1e4"/>
+  <ellipse cx="397" cy="284" rx="135" ry="35" fill="#d5aa80"/>
+  <ellipse cx="397" cy="284" rx="110" ry="22" fill="#68473d"/>
+  <path d="M530 347h40c99 0 106 151 3 165h-43" fill="none" stroke="#f7f1e4" stroke-width="43"/>
+  <path d="M530 357h39c52 0 61 74 7 83h-46" fill="none" stroke="#e6d9c4" stroke-width="15"/>
+  <path d="M344 414c24-37 81-43 110-5-23 13-34 34-32 64-35-9-63-28-78-59" fill="#779270"/>
+  <path d="M397 468c22-38 67-52 105-32-14 29-43 48-84 55" fill="#a2b18a"/>
+  <path d="M391 382v123" fill="none" stroke="#557158" stroke-width="7" stroke-linecap="round"/>
+  <text x="397" y="551" fill="#805f4d" font-family="Georgia,serif" font-size="23" text-anchor="middle">A GOOD LITTLE MOMENT</text>
+</svg>

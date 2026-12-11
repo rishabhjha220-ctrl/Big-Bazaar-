@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title">
+  <title id="title">Product image unavailable</title>
+  <rect width="800" height="800" rx="40" fill="#e9eee4"/>
+  <circle cx="610" cy="180" r="95" fill="#ead2aa"/>
+  <path d="M94 650c98-99 210-104 307-26 94-83 198-82 305 4v82H94z" fill="#cbd9ca"/>
+  <ellipse cx="400" cy="658" rx="222" ry="34" fill="#b8c8b7"/>
+  <path d="M251 307h298v274H251z" fill="#f7f3e8"/>
+  <path d="m224 307 49-76h254l49 76v26H224z" fill="#789476"/>
+  <path d="M224 333h352v40H224z" fill="#638063"/>
+  <path d="M278 412h244v168H278z" fill="#e5eadc"/>
+  <path d="M400 448c-34-37-80-26-83 9-3 28 22 49 83 78 61-29 86-50 83-78-3-35-49-46-83-9" fill="#91a88b"/>
+  <text x="400" y="616" fill="#607b61" font-family="Arial,sans-serif" font-size="21" letter-spacing="4" text-anchor="middle">IMAGE COMING SOON</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title">
+  <title id="title">Botanical Hand Wash</title>
+  <rect width="800" height="800" rx="40" fill="#f2e7e1"/>
+  <circle cx="589" cy="179" r="102" fill="#efc7a6"/>
+  <path d="M92 650c98-110 214-101 307-26 94-85 203-84 309 11v78H92z" fill="#e4cdc1"/>
+  <ellipse cx="400" cy="654" rx="200" ry="32" fill="#d7bfb1"/>
+  <path d="M330 236h143v67H330z" fill="#54725a"/>
+  <path d="M373 181h57v61h-57z" fill="#6f8d70"/>
+  <path d="M429 202h90c30 0 46 21 46 48v35H430z" fill="#718b69"/>
+  <path d="M265 307c0-31 25-56 56-56h161c31 0 56 25 56 56v292c0 45-36 81-81 81H346c-45 0-81-36-81-81z" fill="#8ba888"/>
+  <path d="M281 327h241v247c0 47-29 76-77 76h-87c-48 0-77-29-77-76z" fill="#d8e3cf"/>
+  <rect x="300" y="349" width="203" height="212" rx="10" fill="#f7f1e5"/>
+  <path d="M397 394c-43-44-92-31-99 9-6 34 23 61 99 100 76-39 105-66 99-100-7-40-56-53-99-9" fill="#c77d63"/>
+  <path d="M397 402c-25-37-64-39-79-11 20 1 37 10 54 27-9-35 16-49 25-16" fill="#769274"/>
+  <text x="400" y="522" fill="#46634b" font-family="Georgia,serif" font-size="26" text-anchor="middle">BOTANICAL</text>
+  <text x="400" y="551" fill="#748a69" font-family="Arial,sans-serif" font-size="12" letter-spacing="4" text-anchor="middle">GENTLE DAILY WASH</text>
+  <path d="M171 444c-30-55-10-94 40-111-12 44 0 74 34 93M593 479c35-49 76-49 106-19-40 8-63 28-68 58" fill="#809a75"/>
+</svg>
